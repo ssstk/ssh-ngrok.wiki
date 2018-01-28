@@ -1,9 +1,9 @@
 Welcome to the ssh- wiki!
 
 在pi上安装openvpn
-# sudo openvpn /etc/openvpn/innospace.ovpn
+# sudo openvpn /etc/openvpn/ssss.ovpn
 
-ssh -N -f -R 2222:127.0.0.1:22 like@10.0.0.115
+ssh -N -f -R 2222:127.0.0.1:22 likess@10.0.0.115
 
 ssh -CqTfnN -o TCPKeepAlive=yes -o ServerAliveInterval=60 -R 2222:127.0.0.1:22 like@10.0.0.115
 
